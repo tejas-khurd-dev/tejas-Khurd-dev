@@ -10,10 +10,6 @@
   <a href="mailto:tejaskhurd.dev@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=tejas-khurd-dev&color=blueviolet&style=flat-square&label=Profile+Views" alt="Profile Views">
-</p>
-
 ## About Me
 
 - I'm a passionate developer who loves building things that make a difference
